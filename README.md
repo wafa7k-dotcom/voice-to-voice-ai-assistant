@@ -35,7 +35,7 @@ voice-assistant/
 └── README.md
 ```
 
-## ⚙️ Tools Used and Why
+##  Tools Used and Why
 
 | Stage | Tool | Reason |
 |---|---|---|
@@ -45,7 +45,7 @@ voice-assistant/
 
 Any tool can be swapped for another the same way (e.g. OpenAI Whisper API instead of faster-whisper, or ElevenLabs instead of gTTS) without changing the project structure.
 
-## 🔧 Installation and Setup
+## Installation and Setup
 
 ### 1. Clone the project
 ```bash
